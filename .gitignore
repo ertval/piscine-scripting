@@ -37,5 +37,6 @@ custom_calendar_test.py
 object_to_json_test.py
 tests/clean_the_list_test.py
 tests/merge_two_test.py
+tests/candidates_checker_test.py
 __pycache__/
 
