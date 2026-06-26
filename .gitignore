@@ -34,6 +34,7 @@ tests/check-user_test.sh
 # Python test artifacts
 shopping_test.py
 custom_calendar_test.py
+object_to_json_test.py
 tests/clean_the_list_test.py
 tests/merge_two_test.py
 __pycache__/
