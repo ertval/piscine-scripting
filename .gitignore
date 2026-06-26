@@ -40,4 +40,8 @@ tests/merge_two_test.py
 tests/candidates_checker_test.py
 tests/string_processing_test.py
 __pycache__/
+*.pyc
+
+# Python test artifacts (cont.)
+read_file_test.py
 
