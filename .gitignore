@@ -47,6 +47,7 @@ read_file_test.py
 write_file_test.py
 skip_secrets_test.py
 credentials_searches_test.py
+flex_function_test.py
 logs.json
 credentials.json
 output.txt
