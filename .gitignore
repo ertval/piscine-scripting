@@ -45,5 +45,7 @@ __pycache__/
 # Python test artifacts (cont.)
 read_file_test.py
 write_file_test.py
+skip_secrets_test.py
 output.txt
+out.txt
 
