@@ -38,5 +38,6 @@ object_to_json_test.py
 tests/clean_the_list_test.py
 tests/merge_two_test.py
 tests/candidates_checker_test.py
+tests/string_processing_test.py
 __pycache__/
 
