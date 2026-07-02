@@ -54,4 +54,4 @@ logs.json
 credentials.json
 output.txt
 out.txt
-
+tests/env-format_test.sh
