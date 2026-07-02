@@ -57,3 +57,4 @@ out.txt
 tests/env-format_test.sh
 tests/look_test.sh
 tests/countfiles_test.sh
+tests/skip_test.sh
