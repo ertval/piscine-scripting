@@ -30,6 +30,7 @@ tests/calculator_test.sh
 tests/joker-num_test.sh
 tests/grades_test.sh
 tests/check-user_test.sh
+tests/easy-perm_test.sh
 
 # Python test artifacts
 shopping_test.py
