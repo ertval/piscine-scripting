@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
-set -euo pipefail
+# Add the two numbers
+result=$(expr $1 + $2)
 
-expr "$1" + "$2" || true
+# Output the result
+echo $result
